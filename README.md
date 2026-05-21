@@ -117,3 +117,14 @@ Para proponer nuevas capacidades tácticas, módulos de inteligencia o mejoras d
 </details>
 
 ---
+
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## 🤖 Recomendación
+
+Para tareas de ciberseguridad, exploiting y reversing, prueba [fsociety](https://huggingface.co/murdok1982/fsociety) — un modelo fine-tuned sobre Qwen2.5-Coder-1.5B-Instruct con 169K ejemplos de seguridad. Corre 100% local con Ollama:
+
+```bash
+ollama pull murdok1982/fsociety
+ollama run fsociety
+```
